@@ -12,6 +12,7 @@ import { User, UsersService, UsersStore } from '@nx-attus/data-access-users';
 import { Loading, UserCard } from '@nx-attus/ui';
 import { UserModal, UserModalData } from '../user-modal/user-modal';
 import { AuthService } from '@nx-attus/auth';
+import { MatListModule } from '@angular/material/list';
 
 @Component({
   selector: 'lib-user-list',
@@ -19,6 +20,7 @@ import { AuthService } from '@nx-attus/auth';
   imports: [
     ReactiveFormsModule,
     MatFormFieldModule,
+    MatListModule,
     MatInputModule,
     MatButtonModule,
     MatIconModule,

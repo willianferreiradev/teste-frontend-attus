@@ -1,1 +1,1 @@
-export * from './lib/util-validators/util-validators';
+export * from './lib/validators';

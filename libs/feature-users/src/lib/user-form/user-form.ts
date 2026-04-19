@@ -5,6 +5,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { User } from '@nx-attus/data-access-users';
+import { cpfValidator, phoneValidator } from '@nx-attus/util-validators';
 
 @Component({
   selector: 'lib-user-form',
@@ -25,12 +26,11 @@ export class UserForm {
   user = input<User | null>(null);
   saved = output<Partial<User>>();
 
-  // Todo: Adicionr validators
   form = this.fb.group({
     name: ['', Validators.required],
     email: ['', [Validators.required, Validators.email]],
-    cpf: ['', [Validators.required]],
-    phone: ['', [Validators.required]],
+    cpf: ['', [Validators.required, cpfValidator]],
+    phone: ['', [Validators.required, phoneValidator]],
     phoneType: ['celular', Validators.required],
   });
 

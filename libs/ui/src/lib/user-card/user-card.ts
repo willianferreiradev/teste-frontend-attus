@@ -1,13 +1,13 @@
 import { Component, input, output } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
-import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
+import { MatListModule } from '@angular/material/list';
 import { User } from '@nx-attus/data-access-users';
 
 @Component({
   selector: 'lib-user-card',
   standalone: true,
-  imports: [MatCardModule, MatButtonModule, MatIconModule],
+  imports: [MatButtonModule, MatIconModule, MatListModule],
   templateUrl: './user-card.html',
   styleUrls: ['./user-card.scss'],
 })

@@ -1,11 +1,8 @@
-<mat-card>
-  <mat-card-header>
-    <mat-card-title>{{ user().name }}</mat-card-title>
-    <mat-card-subtitle>{{ user().email }}</mat-card-subtitle>
-  </mat-card-header>
-  <mat-card-actions align="end">
-    <button mat-icon-button color="primary" (click)="edit.emit(user())">
-      <mat-icon>edit</mat-icon>
-    </button>
-  </mat-card-actions>
-</mat-card>
+<mat-list-item>
+  <mat-icon matListItemIcon>person</mat-icon>
+  <span matListItemTitle>{{ user().name }}</span>
+  <span matListItemLine>{{ user().email }}</span>
+  <button mat-icon-button matListItemMeta (click)="edit.emit(user())">
+    <mat-icon>edit</mat-icon>
+  </button>
+</mat-list-item>
