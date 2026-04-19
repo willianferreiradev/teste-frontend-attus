@@ -1,0 +1,20 @@
+<mat-toolbar color="primary">
+  <button mat-icon-button [matMenuTriggerFor]="menu">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <span class="title">Usuários</span>
+
+  <span class="spacer"></span>
+
+  <button mat-icon-button (click)="logout()">
+    <mat-icon>logout</mat-icon>
+  </button>
+</mat-toolbar>
+
+<mat-menu #menu="matMenu">
+  <button mat-menu-item (click)="navigate('/users')">
+    <mat-icon>people</mat-icon>
+    <span>Usuários</span>
+  </button>
+</mat-menu>

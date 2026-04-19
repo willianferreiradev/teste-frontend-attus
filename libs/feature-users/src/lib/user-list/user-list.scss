@@ -1,22 +1,22 @@
-.toolbar {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 16px;
-
-  mat-form-field {
-    flex: 1;
-  }
+.page {
+  max-width: 900px;
+  margin: 80px auto 0;
+  padding: 24px 16px;
+  position: relative;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 16px;
-  padding: 16px;
+.search {
+  width: 100%;
+  margin-bottom: 16px;
 }
 
 .error {
   color: red;
   padding: 16px;
+}
+
+.fab {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
 }
