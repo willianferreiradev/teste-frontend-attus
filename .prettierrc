@@ -1,3 +1,12 @@
 {
+  "plugins": ["prettier-plugin-angular"],
+  "overrides": [
+    {
+      "files": "*.html",
+      "options": {
+        "parser": "angular"
+      }
+    }
+  ],
   "singleQuote": true
 }
