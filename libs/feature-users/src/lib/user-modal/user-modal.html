@@ -1,0 +1,4 @@
+<h2 mat-dialog-title>{{ data.user ? 'Editar usuário' : 'Novo usuário' }}</h2>
+<mat-dialog-content>
+  <lib-user-form [user]="data.user" (saved)="onSaved($event)" />
+</mat-dialog-content>

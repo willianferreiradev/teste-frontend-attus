@@ -1,1 +1,3 @@
-export * from './lib/data-access-users/data-access-users';
+export * from './lib/user.model';
+export * from './lib/users.service';
+export * from './lib/users.store';

@@ -1,0 +1,40 @@
+<div class="toolbar">
+  <mat-form-field appearance="outline">
+    <mat-label>Buscar por nome</mat-label>
+    <input matInput [formControl]="searchControl" />
+    <mat-icon matSuffix>search</mat-icon>
+  </mat-form-field>
+
+  <button mat-stroked-button color="warn" (click)="logout()">
+    <mat-icon>logout</mat-icon>
+    Sair
+  </button>
+
+  <button mat-fab color="warn" (click)="openModal(null)">
+    <mat-icon>add</mat-icon>
+  </button>
+</div>
+
+@if (store.loading()) {
+  <lib-loading />
+}
+
+@if (store.error()) {
+  <p class="error">{{ store.error() }}</p>
+}
+
+@if (!store.loading() && !store.error()) {
+  <div class="grid">
+    @for (user of store.users(); track user.id) {
+      <lib-user-card [user]="user" (edit)="openModal($event)" />
+    }
+  </div>
+
+  <mat-paginator
+    [length]="store.totalItems()"
+    [pageSize]="store.filter().perPage"
+    [pageIndex]="store.filter().page - 1"
+    [pageSizeOptions]="[5, 10, 20]"
+    (page)="onPageChange($event)"
+  />
+}

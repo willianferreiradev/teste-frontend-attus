@@ -1,0 +1,54 @@
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <mat-form-field appearance="outline">
+    <mat-label>Nome</mat-label>
+    <input matInput formControlName="name" />
+    @if (form.get('name')?.hasError('required') && form.get('name')?.touched) {
+      <mat-error>Nome é obrigatório</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>E-mail</mat-label>
+    <input matInput formControlName="email" type="email" />
+    @if (form.get('email')?.hasError('required') && form.get('email')?.touched) {
+      <mat-error>E-mail é obrigatório</mat-error>
+    }
+    @if (form.get('email')?.hasError('email')) {
+      <mat-error>E-mail inválido</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>CPF</mat-label>
+    <input matInput formControlName="cpf" />
+    @if (form.get('cpf')?.hasError('required') && form.get('cpf')?.touched) {
+      <mat-error>CPF é obrigatório</mat-error>
+    }
+    @if (form.get('cpf')?.hasError('cpf')) {
+      <mat-error>CPF inválido</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Telefone</mat-label>
+    <input matInput formControlName="phone" />
+    @if (form.get('phone')?.hasError('required') && form.get('phone')?.touched) {
+      <mat-error>Telefone é obrigatório</mat-error>
+    }
+    @if (form.get('phone')?.hasError('phone')) {
+      <mat-error>Telefone inválido</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Tipo de telefone</mat-label>
+    <mat-select formControlName="phoneType">
+      <mat-option value="celular">Celular</mat-option>
+      <mat-option value="telefone">Telefone</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <button mat-flat-button color="primary" type="submit" [disabled]="form.invalid">
+    Salvar
+  </button>
+</form>

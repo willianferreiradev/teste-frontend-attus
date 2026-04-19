@@ -1,0 +1,404 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Tirso Moura",
+      "email": "tirso.moura@example.com",
+      "phone": "(43) 59219-651",
+      "phoneType": "celular",
+      "cpf": "360.660.622-20"
+    },
+    {
+      "id": 2,
+      "name": "Giovani Peixoto",
+      "email": "giovani.peixoto@example.com",
+      "phone": "(46) 66301-572",
+      "phoneType": "celular",
+      "cpf": "472.300.618-49"
+    },
+    {
+      "id": 3,
+      "name": "Valério Santos",
+      "email": "valerio.santos@example.com",
+      "phone": "(83) 25697-521",
+      "phoneType": "telefone",
+      "cpf": "374.032.321-35"
+    },
+    {
+      "id": 4,
+      "name": "Beatrice Porto",
+      "email": "beatrice.porto@example.com",
+      "phone": "(83) 53766-818",
+      "phoneType": "celular",
+      "cpf": "135.137.871-62"
+    },
+    {
+      "id": 5,
+      "name": "Leonídio Campos",
+      "email": "leonidio.campos@example.com",
+      "phone": "(31) 35369-098",
+      "phoneType": "celular",
+      "cpf": "757.226.542-13"
+    },
+    {
+      "id": 6,
+      "name": "Ralfe Jesus",
+      "email": "ralfe.jesus@example.com",
+      "phone": "(11) 25444-222",
+      "phoneType": "celular",
+      "cpf": "065.127.333-12"
+    },
+    {
+      "id": 7,
+      "name": "Ione Gonçalves",
+      "email": "ione.goncalves@example.com",
+      "phone": "(88) 75218-820",
+      "phoneType": "telefone",
+      "cpf": "187.774.433-65"
+    },
+    {
+      "id": 8,
+      "name": "Jarbas Viana",
+      "email": "jarbas.viana@example.com",
+      "phone": "(64) 71120-403",
+      "phoneType": "telefone",
+      "cpf": "322.104.606-54"
+    },
+    {
+      "id": 9,
+      "name": "Madalene Nunes",
+      "email": "madalene.nunes@example.com",
+      "phone": "(37) 10238-420",
+      "phoneType": "celular",
+      "cpf": "407.232.745-09"
+    },
+    {
+      "id": 10,
+      "name": "Nino Lopes",
+      "email": "nino.lopes@example.com",
+      "phone": "(52) 99599-437",
+      "phoneType": "telefone",
+      "cpf": "244.612.201-92"
+    },
+    {
+      "id": 11,
+      "name": "Dário Carvalho",
+      "email": "dario.carvalho@example.com",
+      "phone": "(92) 48236-749",
+      "phoneType": "celular",
+      "cpf": "155.122.155-15"
+    },
+    {
+      "id": 12,
+      "name": "Ingra da Mota",
+      "email": "ingra.damota@example.com",
+      "phone": "(41) 73562-376",
+      "phoneType": "telefone",
+      "cpf": "451.736.652-97"
+    },
+    {
+      "id": 13,
+      "name": "Antonieta da Mota",
+      "email": "antonieta.damota@example.com",
+      "phone": "(09) 00463-486",
+      "phoneType": "celular",
+      "cpf": "313.028.373-03"
+    },
+    {
+      "id": 14,
+      "name": "Eliézer Pinto",
+      "email": "eliezer.pinto@example.com",
+      "phone": "(23) 13914-094",
+      "phoneType": "celular",
+      "cpf": "747.801.535-22"
+    },
+    {
+      "id": 15,
+      "name": "Xênia Carvalho",
+      "email": "xenia.carvalho@example.com",
+      "phone": "(98) 82826-330",
+      "phoneType": "celular",
+      "cpf": "318.286.125-53"
+    },
+    {
+      "id": 16,
+      "name": "Teodósio das Neves",
+      "email": "teodosio.dasneves@example.com",
+      "phone": "(46) 66018-721",
+      "phoneType": "celular",
+      "cpf": "047.114.076-77"
+    },
+    {
+      "id": 17,
+      "name": "David Barros",
+      "email": "david.barros@example.com",
+      "phone": "(49) 05753-816",
+      "phoneType": "telefone",
+      "cpf": "033.072.010-42"
+    },
+    {
+      "id": 18,
+      "name": "Adruzilo Almeida",
+      "email": "adruzilo.almeida@example.com",
+      "phone": "(11) 45592-972",
+      "phoneType": "celular",
+      "cpf": "883.277.616-25"
+    },
+    {
+      "id": 19,
+      "name": "Wanderleya Rocha",
+      "email": "wanderleya.rocha@example.com",
+      "phone": "(64) 79296-076",
+      "phoneType": "celular",
+      "cpf": "713.242.860-83"
+    },
+    {
+      "id": 20,
+      "name": "Zaira Gomes",
+      "email": "zaira.gomes@example.com",
+      "phone": "(63) 15395-326",
+      "phoneType": "telefone",
+      "cpf": "003.553.724-87"
+    },
+    {
+      "id": 21,
+      "name": "Marinara de Souza",
+      "email": "marinara.desouza@example.com",
+      "phone": "(14) 42898-668",
+      "phoneType": "telefone",
+      "cpf": "514.474.054-55"
+    },
+    {
+      "id": 22,
+      "name": "Brigite da Paz",
+      "email": "brigite.dapaz@example.com",
+      "phone": "(18) 99360-467",
+      "phoneType": "celular",
+      "cpf": "281.054.185-09"
+    },
+    {
+      "id": 23,
+      "name": "Marolo Carvalho",
+      "email": "marolo.carvalho@example.com",
+      "phone": "(16) 08276-024",
+      "phoneType": "celular",
+      "cpf": "882.352.345-13"
+    },
+    {
+      "id": 24,
+      "name": "Candela Ribeiro",
+      "email": "candela.ribeiro@example.com",
+      "phone": "(69) 16740-765",
+      "phoneType": "celular",
+      "cpf": "348.584.305-96"
+    },
+    {
+      "id": 25,
+      "name": "Marinho das Neves",
+      "email": "marinho.dasneves@example.com",
+      "phone": "(59) 31236-840",
+      "phoneType": "telefone",
+      "cpf": "523.312.758-07"
+    },
+    {
+      "id": 26,
+      "name": "Floriano Cavalcanti",
+      "email": "floriano.cavalcanti@example.com",
+      "phone": "(77) 81474-757",
+      "phoneType": "telefone",
+      "cpf": "838.214.480-24"
+    },
+    {
+      "id": 27,
+      "name": "Davino Rodrigues",
+      "email": "davino.rodrigues@example.com",
+      "phone": "(46) 33536-776",
+      "phoneType": "celular",
+      "cpf": "503.660.240-43"
+    },
+    {
+      "id": 28,
+      "name": "Yehudi Lima",
+      "email": "yehudi.lima@example.com",
+      "phone": "(50) 46317-851",
+      "phoneType": "telefone",
+      "cpf": "266.153.260-94"
+    },
+    {
+      "id": 29,
+      "name": "Isis Martins",
+      "email": "isis.martins@example.com",
+      "phone": "(83) 35341-042",
+      "phoneType": "telefone",
+      "cpf": "031.338.324-33"
+    },
+    {
+      "id": 30,
+      "name": "Cibele da Paz",
+      "email": "cibele.dapaz@example.com",
+      "phone": "(13) 08236-829",
+      "phoneType": "celular",
+      "cpf": "826.578.542-90"
+    },
+    {
+      "id": 31,
+      "name": "Nádia Farias",
+      "email": "nadia.farias@example.com",
+      "phone": "(36) 74533-055",
+      "phoneType": "celular",
+      "cpf": "023.016.010-72"
+    },
+    {
+      "id": 32,
+      "name": "Cristofe da Mata",
+      "email": "cristofe.damata@example.com",
+      "phone": "(48) 28667-305",
+      "phoneType": "celular",
+      "cpf": "088.587.128-62"
+    },
+    {
+      "id": 33,
+      "name": "Dircenéia da Costa",
+      "email": "dirceneia.dacosta@example.com",
+      "phone": "(00) 46653-260",
+      "phoneType": "celular",
+      "cpf": "728.710.263-35"
+    },
+    {
+      "id": 34,
+      "name": "Baptista da Paz",
+      "email": "baptista.dapaz@example.com",
+      "phone": "(44) 28686-832",
+      "phoneType": "celular",
+      "cpf": "065.618.732-89"
+    },
+    {
+      "id": 35,
+      "name": "Hildeberto da Mota",
+      "email": "hildeberto.damota@example.com",
+      "phone": "(37) 74877-867",
+      "phoneType": "celular",
+      "cpf": "803.172.477-60"
+    },
+    {
+      "id": 36,
+      "name": "Susie Peixoto",
+      "email": "susie.peixoto@example.com",
+      "phone": "(29) 60178-715",
+      "phoneType": "telefone",
+      "cpf": "356.431.675-22"
+    },
+    {
+      "id": 37,
+      "name": "Ivaldo das Neves",
+      "email": "ivaldo.dasneves@example.com",
+      "phone": "(91) 67286-874",
+      "phoneType": "celular",
+      "cpf": "108.136.812-86"
+    },
+    {
+      "id": 38,
+      "name": "Xénio da Conceição",
+      "email": "xenio.daconceicao@example.com",
+      "phone": "(50) 47613-933",
+      "phoneType": "celular",
+      "cpf": "640.118.687-95"
+    },
+    {
+      "id": 39,
+      "name": "Dirce Barros",
+      "email": "dirce.barros@example.com",
+      "phone": "(10) 44681-072",
+      "phoneType": "celular",
+      "cpf": "212.462.830-50"
+    },
+    {
+      "id": 40,
+      "name": "Elvira Rezende",
+      "email": "elvira.rezende@example.com",
+      "phone": "(14) 57942-474",
+      "phoneType": "telefone",
+      "cpf": "654.314.544-71"
+    },
+    {
+      "id": 41,
+      "name": "Tamara de Souza",
+      "email": "tamara.desouza@example.com",
+      "phone": "(51) 20443-221",
+      "phoneType": "celular",
+      "cpf": "075.846.033-35"
+    },
+    {
+      "id": 42,
+      "name": "Elpídio Gonçalves",
+      "email": "elpidio.goncalves@example.com",
+      "phone": "(06) 49607-639",
+      "phoneType": "telefone",
+      "cpf": "865.820.310-74"
+    },
+    {
+      "id": 43,
+      "name": "Miuke da Costa",
+      "email": "miuke.dacosta@example.com",
+      "phone": "(12) 65919-970",
+      "phoneType": "celular",
+      "cpf": "173.457.162-44"
+    },
+    {
+      "id": 44,
+      "name": "Rejane Cardoso",
+      "email": "rejane.cardoso@example.com",
+      "phone": "(46) 47375-284",
+      "phoneType": "celular",
+      "cpf": "832.882.838-32"
+    },
+    {
+      "id": 45,
+      "name": "Taciana Alves",
+      "email": "taciana.alves@example.com",
+      "phone": "(51) 97361-100",
+      "phoneType": "celular",
+      "cpf": "542.211.224-55"
+    },
+    {
+      "id": 46,
+      "name": "Célia Carvalho",
+      "email": "celia.carvalho@example.com",
+      "phone": "(05) 84989-855",
+      "phoneType": "celular",
+      "cpf": "478.438.361-10"
+    },
+    {
+      "id": 47,
+      "name": "Anésia Caldeira",
+      "email": "anesia.caldeira@example.com",
+      "phone": "(27) 59064-226",
+      "phoneType": "celular",
+      "cpf": "044.850.872-98"
+    },
+    {
+      "id": 48,
+      "name": "Aubri da Mota",
+      "email": "aubri.damota@example.com",
+      "phone": "(54) 53271-942",
+      "phoneType": "celular",
+      "cpf": "207.121.218-54"
+    },
+    {
+      "id": 49,
+      "name": "Filoteu de Souza",
+      "email": "filoteu.desouza@example.com",
+      "phone": "(40) 93227-950",
+      "phoneType": "celular",
+      "cpf": "586.231.816-03"
+    },
+    {
+      "id": 50,
+      "name": "Raquel Fogaça",
+      "email": "raquel.fogaca@example.com",
+      "phone": "(18) 31174-553",
+      "phoneType": "telefone",
+      "cpf": "255.517.323-47"
+    }
+  ]
+}
