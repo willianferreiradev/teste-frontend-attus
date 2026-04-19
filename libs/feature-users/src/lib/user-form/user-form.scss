@@ -4,3 +4,12 @@ form {
   gap: 8px;
   min-width: 400px;
 }
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 8px; /* Espaçamento extra entre os campos */
+}
+
+:host ::ng-deep .mat-mdc-form-field-subscript-wrapper {
+  position: relative !important; 
+}

@@ -2,7 +2,9 @@
   <mat-icon matListItemIcon>person</mat-icon>
   <span matListItemTitle>{{ user().name }}</span>
   <span matListItemLine>{{ user().email }}</span>
-  <button mat-icon-button matListItemMeta (click)="edit.emit(user())">
-    <mat-icon>edit</mat-icon>
-  </button>
+  <div matListItemMeta>
+    <button mat-icon-button (click)="edit.emit(user())">
+      <mat-icon>edit</mat-icon>
+    </button>
+  </div>
 </mat-list-item>

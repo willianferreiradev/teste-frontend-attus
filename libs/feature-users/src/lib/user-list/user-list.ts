@@ -9,7 +9,7 @@ import { MatInputModule } from '@angular/material/input';
 import { MatPaginatorModule, PageEvent } from '@angular/material/paginator';
 import { debounceTime, distinctUntilChanged, switchMap, tap } from 'rxjs';
 import { User, UsersService, UsersStore } from '@nx-attus/data-access-users';
-import { Loading, UserCard } from '@nx-attus/ui';
+import { Loading, UserItem } from '@nx-attus/ui';
 import { UserModal, UserModalData } from '../user-modal/user-modal';
 import { AuthService } from '@nx-attus/auth';
 import { MatListModule } from '@angular/material/list';
@@ -25,7 +25,7 @@ import { MatListModule } from '@angular/material/list';
     MatButtonModule,
     MatIconModule,
     MatPaginatorModule,
-    UserCard,
+    UserItem,
     Loading,
   ],
   templateUrl: './user-list.html',

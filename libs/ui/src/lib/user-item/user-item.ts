@@ -5,13 +5,13 @@ import { MatListModule } from '@angular/material/list';
 import { User } from '@nx-attus/data-access-users';
 
 @Component({
-  selector: 'lib-user-card',
+  selector: 'lib-user-item',
   standalone: true,
   imports: [MatButtonModule, MatIconModule, MatListModule],
-  templateUrl: './user-card.html',
-  styleUrls: ['./user-card.scss'],
+  templateUrl: './user-item.html',
+  styleUrls: ['./user-item.scss'],
 })
-export class UserCard {
+export class UserItem {
   user = input.required<User>();
   edit = output<User>();
 }
